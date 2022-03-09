@@ -13,8 +13,8 @@ Tech Talk
 
 
 ### Looking at python menu: 1st example
-     * Hard coded the values into the print statements 
-     * Not efficient 
+* Hard coded the values into the print statements 
+* Not efficient 
 * Try exception: structure that will use to handle errors
 
 ### 2nd example: Same program more efficient 
