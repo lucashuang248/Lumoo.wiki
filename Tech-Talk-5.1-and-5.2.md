@@ -32,6 +32,10 @@ image
 
 ### 5.1 Actions
 > 1. 
+* The World Wide Web: has massively evolved, enabled people to communicate across the word almost instantaneously, share thoughts online, and spread news and information. 
+* Multitasking and High Speed: Computers have enabled people to be more productive and efficient by allowing people to multitask at ease
+* People and companies van track you or even hack you; invasion of security/privacy. Also the spread of misinformation. 
+
 > 2. I believe that the effects of dopamine are very real which is why we must be careful with what.whom we surround ourselves with. If we find pleasure in the wrong aspects of life, it can take away from what we already have, while also leading us down paths that may not be safe nor healthy. I think that one example in my personal life is social media and streaming platforms such as Netflix. I find pleasure doing these leisurely activities but they can also prevent me from being productive; especially in school which does not bring me as much pleasure. I think that by limiting the amount of time that I spend on social media and watching videos/shows, I will be able to find more joy in the simpler things in life. 
 
 ### 5.2 Actions
