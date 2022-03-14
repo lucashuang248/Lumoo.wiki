@@ -19,7 +19,7 @@ Tree Structure/Brainstorming Web Layout
 ***
 
 
-## Plan: Use a series of buttons in a tree-like format which finally leads to a collection of funkos to choose from. 
+### Plan: Use a series of buttons in a tree-like format which finally leads to a collection of funkos to choose from. 
 Here is our tree structure plan and what we imagine implementing into our website: 
 
 > ![IMG_5445 HEIC](https://user-images.githubusercontent.com/89277966/153532546-2d0c0d0e-c098-401e-b7ff-ad47af59af4f.jpg)
@@ -56,3 +56,4 @@ You will be provided with a significant amount of class time during the remainde
 
 ***
 
+[Link to College Board Responses](https://github.com/kiannp44/n224-pokeman/wiki/Funko-Pop-Recommendations-Written-Section-Gavin-&-Lucas#written-portion) 
