@@ -29,3 +29,11 @@
 3. For additional challenge and review, build a Christmas tree with *s or a pattern of your choice
 image
 4. Add two items below to get ready for animations and interacting with terminal codes
+
+> 5.1 Actions
+> 1. 
+> 2. I believe that the effects of dopamine are very real which is why we must be careful with what.whom we surround ourselves with. If we find pleasure in the wrong aspects of life, it can take away from what we already have, while also leading us down paths that may not be safe nor healthy. I think that one example in my personal life is social media and streaming platforms such as Netflix. I find pleasure doing these leisurely activities but they can also prevent me from being productive; especially in school which does not bring me as much pleasure. I think that by limiting the amount of time that I spend on social media and watching videos/shows, I will be able to find more joy in the simpler things in life. 
+>5.2 Actions
+> 1. 
+> 2.
+> 3. 
